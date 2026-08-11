@@ -1,0 +1,15 @@
+# Maven build folder
+target/
+
+# System / OS files
+.DS_Store
+
+# Logs & Test outputs
+*.log
+test-output/
+extent-reports/
+
+# IDE specific files
+.vscode/
+.idea/
+*.iml
